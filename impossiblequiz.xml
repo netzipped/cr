@@ -1,0 +1,19 @@
+This XML file does not appear to have any style information associated with it. The document tree is shown below.
+<Module>
+<ModulePrefs/>
+<Content type="html">
+<![CDATA[ 
+<html lang="en">
+<head> 
+</head>
+<body>
+<script src="https://cdn.jsdelivr.net/gh/somer-sheff-73/xv@main/ruffle.js"></script>
+
+<object width="100%" height="100%">
+    <param name="movie" value="https://cdn.jsdelivr.net/gh/bit-73-life/q@main/theimpossiblequiz2.swf">
+    <embed src="https://cdn.jsdelivr.net/gh/bit-73-life/q@main/theimpossiblequiz2.swf" width="100%" height="100%">
+</body>
+</html>
+ ]]>
+</Content>
+</Module>
